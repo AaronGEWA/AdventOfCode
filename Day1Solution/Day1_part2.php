@@ -1,5 +1,5 @@
 <?php
-$file = fopen('Day1Input.txt', 'r');
+$file = fopen(__DIR__ . '/Day1Input.txt', 'r');
 $count = array();
 while (($line = fgets($file)) !== false) {
     $line = (int) trim($line);
