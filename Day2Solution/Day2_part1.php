@@ -19,4 +19,4 @@ while (($char = fgetc($file)) !== false) {
     }
 }
 
-echo "\n" . $steps;
+echo $steps;
