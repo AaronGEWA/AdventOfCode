@@ -116,7 +116,7 @@ class GridNode {
     }
     public function __toString(){return (string) $this->ID;}
 }
-$file = fopen(__DIR__ . '/Day6input.txt', 'r');
+$file = fopen(__DIR__ . '/Day6example.txt', 'r');
 
 $connections = array();
 
