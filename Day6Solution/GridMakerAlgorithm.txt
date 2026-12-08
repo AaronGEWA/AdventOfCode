@@ -1,0 +1,10 @@
+1: Set a node with 2 connections as the top left node
+2: Set a connected node as the one below the top left node
+3: Traverse the series of nodes with 3 connections and set each as the node below the prior node
+4: Set the nodes to the right of each traversed node
+5: Once a node with only 2 connections is reached, end the traversal
+6: The remaining connected node of the top left node is the new start
+7: Repeat until a node with no remaining rightward node is found
+8: The grid is mapped
+9: count traversal steps across the grid
+10 find center
