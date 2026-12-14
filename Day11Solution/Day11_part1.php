@@ -10,11 +10,11 @@ while (($line = fgets($file)) !== false) {
 
 $acc = 2026; //The searched ID
 foreach ($instructions as $inst) {
-    $acc = do_instruciton($inst, $acc);
+    $acc = do_instruction($inst, $acc);
     echo "$acc\n";
 }
 
-function do_instruciton(array $instruction,int $acc){
+function do_instruction(array $instruction,int $acc){
     if (in_array('if', $instruction)) {
         if (in_array('>', $instruction)) {
             if ($acc <= array_pop($instruction)) {
